@@ -19,7 +19,7 @@
             "open_issues": 675,
             "owner": "OpenTalker",
             "repo": "SadTalker",
-            "stars": 14231,
+            "stars": 14232,
             "topics": [
               "audio-driven-talking-face",
               "cvpr2023",
@@ -78,7 +78,7 @@
             "open_issues": 79,
             "owner": "yoyo-nb",
             "repo": "Thin-Plate-Spline-Motion-Model",
-            "stars": 3608,
+            "stars": 3609,
             "topics": [
               "deep-learning",
               "deepfake",
@@ -108,7 +108,7 @@
             "open_issues": 102,
             "owner": "yerfor",
             "repo": "GeneFace",
-            "stars": 2656,
+            "stars": 2655,
             "topics": [
               "nerf",
               "pytorch",
@@ -201,7 +201,7 @@
             "open_issues": 10,
             "owner": "michaelzhang-ai",
             "repo": "Text2Video",
-            "stars": 439,
+            "stars": 438,
             "topics": [
               "aigc",
               "avatar",
@@ -241,7 +241,7 @@
             "open_issues": 13,
             "owner": "wangsuzhen",
             "repo": "Audio2Head",
-            "stars": 351,
+            "stars": 350,
             "topics": [
               "codes",
               "ijcai2021",
@@ -579,7 +579,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:12:23.748Z",
+    "last_updated": "2026-12-01T05:56:43.179Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of 'Talking Head Generation' resources. Features influential papers, groundbreaking algorithms, crucial GitHub repositories, insightful videos, and more. Ideal for AI enthusiasts, researchers, and graphics professionals",
