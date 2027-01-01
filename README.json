@@ -15,11 +15,11 @@
             "id": 569518584,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2024-06-26T12:51:53Z",
-            "open_issues": 675,
+            "last_commit": "2026-12-24T12:37:18Z",
+            "open_issues": 559,
             "owner": "OpenTalker",
             "repo": "SadTalker",
-            "stars": 14234,
+            "stars": 14287,
             "topics": [
               "audio-driven-talking-face",
               "cvpr2023",
@@ -47,10 +47,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2024-07-06T21:35:18Z",
-            "open_issues": 53,
+            "open_issues": 56,
             "owner": "AIGC-Audio",
             "repo": "AudioGPT",
-            "stars": 10169,
+            "stars": 10161,
             "topics": [
               "audio",
               "gpt",
@@ -78,7 +78,7 @@
             "open_issues": 79,
             "owner": "yoyo-nb",
             "repo": "Thin-Plate-Spline-Motion-Model",
-            "stars": 3609,
+            "stars": 3608,
             "topics": [
               "deep-learning",
               "deepfake",
@@ -108,7 +108,7 @@
             "open_issues": 102,
             "owner": "yerfor",
             "repo": "GeneFace",
-            "stars": 2655,
+            "stars": 2651,
             "topics": [
               "nerf",
               "pytorch",
@@ -133,7 +133,7 @@
             "open_issues": 70,
             "owner": "numz",
             "repo": "sd-wav2lip-uhq",
-            "stars": 1422,
+            "stars": 1424,
             "topics": [
               "audio-driven-talking-face",
               "deep-fake",
@@ -171,7 +171,7 @@
             "open_issues": 34,
             "owner": "harlanhong",
             "repo": "CVPR2022-DaGAN",
-            "stars": 997,
+            "stars": 996,
             "topics": [
               "deepfake",
               "depth",
@@ -201,7 +201,7 @@
             "open_issues": 10,
             "owner": "michaelzhang-ai",
             "repo": "Text2Video",
-            "stars": 438,
+            "stars": 439,
             "topics": [
               "aigc",
               "avatar",
@@ -241,7 +241,7 @@
             "open_issues": 13,
             "owner": "wangsuzhen",
             "repo": "Audio2Head",
-            "stars": 350,
+            "stars": 349,
             "topics": [
               "codes",
               "ijcai2021",
@@ -297,11 +297,11 @@
             "id": 632778930,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-10-21T11:22:21Z",
+            "last_commit": "2026-12-26T14:32:24Z",
             "open_issues": 0,
             "owner": "wladradchenko",
             "repo": "wunjo.wladradchenko.ru",
-            "stars": 1192,
+            "stars": 1198,
             "topics": [
               "controlnet",
               "deepfake",
@@ -342,7 +342,7 @@
             "open_issues": 43,
             "owner": "Weizhi-Zhong",
             "repo": "IP_LAP",
-            "stars": 732,
+            "stars": 730,
             "topics": [
               "audio-driven-talking-face",
               "cvpr2023",
@@ -428,7 +428,7 @@
             "open_issues": 22,
             "owner": "TheTempAccount",
             "repo": "Co-Speech-Motion-Generation",
-            "stars": 209,
+            "stars": 210,
             "topics": [
               "co-speech-gesture",
               "generation-algorithms",
@@ -523,7 +523,7 @@
             "open_issues": 1,
             "owner": "nihaomiao",
             "repo": "WACV23_TSNet",
-            "stars": 148,
+            "stars": 147,
             "topics": [
               "deep-fake",
               "motion-transfer",
@@ -550,7 +550,7 @@
             "open_issues": 6,
             "owner": "michaelzhang-ai",
             "repo": "Speech2Video",
-            "stars": 100,
+            "stars": 98,
             "topics": [
               "3d",
               "accv",
@@ -579,7 +579,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T13:09:48.667Z",
+    "last_updated": "2027-01-01T21:44:21.079Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of 'Talking Head Generation' resources. Features influential papers, groundbreaking algorithms, crucial GitHub repositories, insightful videos, and more. Ideal for AI enthusiasts, researchers, and graphics professionals",
@@ -588,10 +588,10 @@
       "language": null,
       "license": "Apache-2.0",
       "last_commit": "2023-10-17T18:50:33Z",
-      "open_issues": 5,
+      "open_issues": 7,
       "owner": "Curated-Awesome-Lists",
       "repo": "awesome-ai-talking-heads",
-      "stars": 74,
+      "stars": 75,
       "topics": [
         "ai-art",
         "awesome-list",
